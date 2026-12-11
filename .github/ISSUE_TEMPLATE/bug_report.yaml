@@ -33,7 +33,7 @@ body:
     attributes:
       label: Which build are you running?
       options:
-        - Slim (framework-dependent, requires .NET 10)
+        - Slim (framework-dependent, requires .NET 11)
         - Self-contained (bundled runtime)
         - Built from source
     validations:

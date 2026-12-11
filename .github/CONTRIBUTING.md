@@ -21,11 +21,11 @@ This project and everyone participating in it is governed by our [Code of Conduc
 
 ## Development Workflow
 
-Always develop against the latest stable .NET SDK (currently .NET 10): [Latest .NET](https://dotnet.microsoft.com/download). The project targets `net10.0` and uses Avalonia 12.
+Always develop against the latest stable .NET SDK (currently .NET 11): [Latest .NET](https://dotnet.microsoft.com/download). The project targets `net11.0` and uses Avalonia 12.
 
 ### Prerequisites
 
-- .NET 10 SDK
+- .NET 11 SDK
 - Windows 10 / 11 (the app publishes `win-x64` only; tests run cross-platform)
 - PowerShell 7+ (for the signing script and dev workflow scripts)
 - A code-signing certificate if you intend to ship a signed binary locally; see [README - Code signing](../README.md#code-signing).

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RunSettings>
+  <DataCollectionRunSettings>
+    <DataCollectors>
+      <DataCollector friendlyName="XPlat code coverage">
+        <Configuration>
+          <!-- Avalonia's XAML compiler emits types named with 0x01 characters, mapped to .axaml files.
+               XML cannot hold them, so the Cobertura report fails unless that code is excluded. -->
+          <ExcludeByFile>**/*.axaml</ExcludeByFile>
+        </Configuration>
+      </DataCollector>
+    </DataCollectors>
+  </DataCollectionRunSettings>
+</RunSettings>
