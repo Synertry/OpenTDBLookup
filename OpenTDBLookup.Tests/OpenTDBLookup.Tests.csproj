@@ -4,6 +4,7 @@
     <TargetFramework>net11.0</TargetFramework>
     <OutputType>Exe</OutputType>
     <IsPackable>false</IsPackable>
+    <RunSettingsFilePath>$(MSBuildThisFileDirectory)coverlet.runsettings</RunSettingsFilePath>
     <!-- Nullable, ImplicitUsings, LangVersion come from Directory.Build.props -->
   </PropertyGroup>
 
