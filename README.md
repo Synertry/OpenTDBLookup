@@ -19,8 +19,8 @@ OpenTDBLookup is a small Windows desktop app that maintains a local cache of eve
 
 Two builds are published with each release:
 
-- **`OpenTDBLookup-vX.Y.Z-win-x64.exe`** (slim, ~16 MB) - default. Requires the [.NET 10 runtime](https://dotnet.microsoft.com/download) on the target machine.
-- **`OpenTDBLookup-vX.Y.Z-win-x64-selfcontained.exe`** (portable, ~50 MB) - bundles the runtime. Use this when you can't or won't install .NET 10 on the target machine.
+- **`OpenTDBLookup-vX.Y.Z-win-x64.exe`** (slim, ~16 MB) - default. Requires the [.NET 11 runtime](https://dotnet.microsoft.com/download) on the target machine.
+- **`OpenTDBLookup-vX.Y.Z-win-x64-selfcontained.exe`** (portable, ~50 MB) - bundles the runtime. Use this when you can't or won't install .NET 11 on the target machine.
 
 Steps:
 
@@ -52,7 +52,7 @@ OpenTDBLookup always passes `encode=base64` and decodes locally to avoid HTML-en
 
 Prerequisites:
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/download)
+- [.NET 11 SDK](https://dotnet.microsoft.com/download)
 - Windows 10 / 11 (Avalonia targets `win-x64`)
 - PowerShell 7+ (for the signing script)
 
@@ -66,7 +66,7 @@ dotnet test
 
 Two publish profiles are supported.
 
-**Slim** - framework-dependent, requires .NET 10 on the target. Smallest binary, fastest startup. Use this for personal use and CI builds where you control the runtime:
+**Slim** - framework-dependent, requires .NET 11 on the target. Smallest binary, fastest startup. Use this for personal use and CI builds where you control the runtime:
 
 ```powershell
 dotnet publish OpenTDBLookup -c Release -r win-x64 --no-self-contained `

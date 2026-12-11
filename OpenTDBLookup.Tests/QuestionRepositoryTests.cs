@@ -130,7 +130,7 @@ public sealed class QuestionRepositoryTests : IDisposable
     [Fact]
     public async Task LoadAsync_recovers_from_corrupt_json()
     {
-        await File.WriteAllTextAsync(_filePath, "{ this is not valid json");
+        await File.WriteAllTextAsync(_filePath, "{ this is not valid json", TestContext.Current.CancellationToken);
         var repo = NewRepo();
 
         await repo.LoadAsync(CancellationToken.None);
