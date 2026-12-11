@@ -10,7 +10,7 @@ on:
       dotnet-version:
         required: false
         type: string
-        default: '10.0.x'
+        default: '11.0.x'
         description: "Specific .NET SDK version"
       ref:
         required: false

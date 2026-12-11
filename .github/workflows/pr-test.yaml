@@ -33,7 +33,7 @@ jobs:
     uses: ./.github/workflows/test.yaml
     with:
       os: ubuntu-latest # one OS only on PRs; the full matrix runs in CI on main
-      dotnet-version: '10.0.x'
+      dotnet-version: '11.0.x'
       ref: ${{ github.head_ref }}
 
   label:
